@@ -4,15 +4,10 @@ Standalone finance-domain extraction from the larger WorldMonitor project.
 
 ## Run
 
-From the repo root:
+From this folder:
 
 ```bash
-npm run dev:finance-news
-```
-
-Or from this folder:
-
-```bash
+npm install
 npm run dev
 ```
 
